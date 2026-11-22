@@ -1,0 +1,16 @@
+Citra: cju2r6mt2om21099352pny5gw
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 87890.0 px²
+  • Perimeter         : 2815.2 px
+  • Solidity          : 0.776
+  • Aspect Ratio      : 1.042
+  • Major Axis        : 416.4 px
+  • Feret Diameter    : 442.3 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 416.4 px, Feret 442.3 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2815.2 px dengan solidity 0.776.

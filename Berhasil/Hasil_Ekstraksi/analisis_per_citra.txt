@@ -1,0 +1,451 @@
+ANALISIS OTOMATIS PER CITRA — 25 CITRA POLIP
+============================================================
+
+Citra: cju0sxqiclckk08551ycbwhno
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 51786.0 px²
+  • Perimeter         : 1408.6 px
+  • Solidity          : 0.788
+  • Aspect Ratio      : 1.727
+  • Major Axis        : 483.0 px
+  • Feret Diameter    : 491.2 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung MEMANJANG (lebar > tinggi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 483.0 px, Feret 491.2 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1408.6 px dengan solidity 0.788.
+
+
+Citra: cju1c0qb4tzi308355wtsnp0y
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 162335.0 px²
+  • Perimeter         : 2880.5 px
+  • Solidity          : 0.720
+  • Aspect Ratio      : 1.150
+  • Major Axis        : 601.3 px
+  • Feret Diameter    : 588.1 px
+
+Interpretasi:
+  • Ukuran objek tergolong BESAR dibanding rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum JAUH DI ATAS rata-rata (major axis 601.3 px, Feret 588.1 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2880.5 px dengan solidity 0.720.
+
+
+Citra: cju1c6yfz42md08550zgoz3pw
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 86278.0 px²
+  • Perimeter         : 1790.4 px
+  • Solidity          : 0.875
+  • Aspect Ratio      : 0.685
+  • Major Axis        : 432.7 px
+  • Feret Diameter    : 451.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 432.7 px, Feret 451.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1790.4 px dengan solidity 0.875.
+
+
+Citra: cju1cj3f0qi5n0993ut8f49rj
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 73040.0 px²
+  • Perimeter         : 2005.2 px
+  • Solidity          : 0.850
+  • Aspect Ratio      : 0.779
+  • Major Axis        : 377.1 px
+  • Feret Diameter    : 448.7 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 377.1 px, Feret 448.7 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2005.2 px dengan solidity 0.850.
+
+
+Citra: cju1f15k3w4ct0835cmde6ypo
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 53672.0 px²
+  • Perimeter         : 2039.4 px
+  • Solidity          : 0.804
+  • Aspect Ratio      : 0.913
+  • Major Axis        : 333.9 px
+  • Feret Diameter    : 354.6 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 333.9 px, Feret 354.6 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2039.4 px dengan solidity 0.804.
+
+
+Citra: cju1fr4etsmrr09933u4t4aql
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 74680.0 px²
+  • Perimeter         : 1114.9 px
+  • Solidity          : 0.971
+  • Aspect Ratio      : 0.896
+  • Major Axis        : 354.7 px
+  • Feret Diameter    : 381.0 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek SANGAT KOMPAK (batas hampir konveks).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 354.7 px, Feret 381.0 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1114.9 px dengan solidity 0.971.
+
+
+Citra: cju2lberzkdzm09938cl40pog
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 118177.0 px²
+  • Perimeter         : 2692.1 px
+  • Solidity          : 0.929
+  • Aspect Ratio      : 1.495
+  • Major Axis        : 508.6 px
+  • Feret Diameter    : 541.7 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung MEMANJANG (lebar > tinggi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum JAUH DI ATAS rata-rata (major axis 508.6 px, Feret 541.7 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2692.1 px dengan solidity 0.929.
+
+
+Citra: cju2nbdpmlmcj0993s1cht0dz
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 118360.0 px²
+  • Perimeter         : 2462.0 px
+  • Solidity          : 0.823
+  • Aspect Ratio      : 0.920
+  • Major Axis        : 445.5 px
+  • Feret Diameter    : 481.7 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 445.5 px, Feret 481.7 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2462.0 px dengan solidity 0.823.
+
+
+Citra: cju2ntxtdzlvu0799xl3j9pan
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 23994.0 px²
+  • Perimeter         : 834.5 px
+  • Solidity          : 0.871
+  • Aspect Ratio      : 1.071
+  • Major Axis        : 195.9 px
+  • Feret Diameter    : 224.3 px
+
+Interpretasi:
+  • Ukuran objek tergolong KECIL dibanding rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum DI BAWAH rata-rata (major axis 195.9 px, Feret 224.3 px).
+  • Bentuk batas objek digambarkan oleh perimeter 834.5 px dengan solidity 0.871.
+
+
+Citra: cju2okvco06xc0799kxe5n1qh
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 98264.0 px²
+  • Perimeter         : 3148.1 px
+  • Solidity          : 0.864
+  • Aspect Ratio      : 0.976
+  • Major Axis        : 478.4 px
+  • Feret Diameter    : 481.7 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 478.4 px, Feret 481.7 px).
+  • Bentuk batas objek digambarkan oleh perimeter 3148.1 px dengan solidity 0.864.
+
+
+Citra: cju2p0eveqtdc0835gpi3p93i
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 66731.0 px²
+  • Perimeter         : 1738.2 px
+  • Solidity          : 0.823
+  • Aspect Ratio      : 0.757
+  • Major Axis        : 343.7 px
+  • Feret Diameter    : 402.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 343.7 px, Feret 402.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1738.2 px dengan solidity 0.823.
+
+
+Citra: cju2qqn5ys4uo0988ewrt2ip2
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 80961.0 px²
+  • Perimeter         : 3689.1 px
+  • Solidity          : 0.798
+  • Aspect Ratio      : 0.851
+  • Major Axis        : 413.0 px
+  • Feret Diameter    : 424.5 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 413.0 px, Feret 424.5 px).
+  • Bentuk batas objek digambarkan oleh perimeter 3689.1 px dengan solidity 0.798.
+
+
+Citra: cju2r2obh2bjm08553kng0rh7
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 98229.0 px²
+  • Perimeter         : 1996.9 px
+  • Solidity          : 0.901
+  • Aspect Ratio      : 1.018
+  • Major Axis        : 405.8 px
+  • Feret Diameter    : 438.6 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 405.8 px, Feret 438.6 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1996.9 px dengan solidity 0.901.
+
+
+Citra: cju2r6mt2om21099352pny5gw
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 87890.0 px²
+  • Perimeter         : 2815.2 px
+  • Solidity          : 0.776
+  • Aspect Ratio      : 1.042
+  • Major Axis        : 416.4 px
+  • Feret Diameter    : 442.3 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 416.4 px, Feret 442.3 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2815.2 px dengan solidity 0.776.
+
+
+Citra: cju2rkjfwoxys0993x768l1j2
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 68472.0 px²
+  • Perimeter         : 1566.8 px
+  • Solidity          : 0.904
+  • Aspect Ratio      : 1.348
+  • Major Axis        : 393.2 px
+  • Feret Diameter    : 418.0 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung MEMANJANG (lebar > tinggi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 393.2 px, Feret 418.0 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1566.8 px dengan solidity 0.904.
+
+
+Citra: cju2sggy13na70855tbeoqgha
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 50457.0 px²
+  • Perimeter         : 1506.4 px
+  • Solidity          : 0.895
+  • Aspect Ratio      : 0.551
+  • Major Axis        : 393.6 px
+  • Feret Diameter    : 423.2 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 393.6 px, Feret 423.2 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1506.4 px dengan solidity 0.895.
+
+
+Citra: cju2t9tdwuk700835kv0ljmtl
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 48929.0 px²
+  • Perimeter         : 1202.7 px
+  • Solidity          : 0.921
+  • Aspect Ratio      : 0.728
+  • Major Axis        : 315.4 px
+  • Feret Diameter    : 337.2 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum DI BAWAH rata-rata (major axis 315.4 px, Feret 337.2 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1202.7 px dengan solidity 0.921.
+
+
+Citra: cju2top2ruxxy0988p1svx36g
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 111920.0 px²
+  • Perimeter         : 2178.2 px
+  • Solidity          : 0.884
+  • Aspect Ratio      : 0.673
+  • Major Axis        : 460.0 px
+  • Feret Diameter    : 513.8 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 460.0 px, Feret 513.8 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2178.2 px dengan solidity 0.884.
+
+
+Citra: cju2u4pymvc720988wsxrmi84
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 77147.0 px²
+  • Perimeter         : 1539.7 px
+  • Solidity          : 0.948
+  • Aspect Ratio      : 0.683
+  • Major Axis        : 396.1 px
+  • Feret Diameter    : 405.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung TEGAK (tinggi > lebar).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 396.1 px, Feret 405.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1539.7 px dengan solidity 0.948.
+
+
+Citra: cju2uokeg5jm20799xwgsyz89
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 67965.0 px²
+  • Perimeter         : 2090.9 px
+  • Solidity          : 0.802
+  • Aspect Ratio      : 1.303
+  • Major Axis        : 392.4 px
+  • Feret Diameter    : 391.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung MEMANJANG (lebar > tinggi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 392.4 px, Feret 391.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 2090.9 px dengan solidity 0.802.
+
+
+Citra: cju2uwz9f5yf1085506cfamfx
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 276956.0 px²
+  • Perimeter         : 3658.4 px
+  • Solidity          : 0.917
+  • Aspect Ratio      : 1.227
+  • Major Axis        : 689.4 px
+  • Feret Diameter    : 727.1 px
+
+Interpretasi:
+  • Ukuran objek tergolong BESAR dibanding rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum JAUH DI ATAS rata-rata (major axis 689.4 px, Feret 727.1 px).
+  • Bentuk batas objek digambarkan oleh perimeter 3658.4 px dengan solidity 0.917.
+
+
+Citra: cju2wtwj87kys0855kx6mddzw
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 67677.0 px²
+  • Perimeter         : 1738.4 px
+  • Solidity          : 0.772
+  • Aspect Ratio      : 1.031
+  • Major Axis        : 471.5 px
+  • Feret Diameter    : 456.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 471.5 px, Feret 456.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1738.4 px dengan solidity 0.772.
+
+
+Citra: cju2wzu8wxtgu09880ku9x1pg
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 35377.0 px²
+  • Perimeter         : 1306.1 px
+  • Solidity          : 0.926
+  • Aspect Ratio      : 1.410
+  • Major Axis        : 284.7 px
+  • Feret Diameter    : 297.0 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek cenderung MEMANJANG (lebar > tinggi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum DI BAWAH rata-rata (major axis 284.7 px, Feret 297.0 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1306.1 px dengan solidity 0.926.
+
+
+Citra: cju2xf8e5y2wm08359vcgk09b
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 66396.0 px²
+  • Perimeter         : 3244.4 px
+  • Solidity          : 0.802
+  • Aspect Ratio      : 0.863
+  • Major Axis        : 325.6 px
+  • Feret Diameter    : 363.6 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek MEMILIKI BANYAK CEKUNGAN (tidak beraturan).
+  • Dimensi objek: dimensi maksimum mendekati rata-rata (major axis 325.6 px, Feret 363.6 px).
+  • Bentuk batas objek digambarkan oleh perimeter 3244.4 px dengan solidity 0.802.
+
+
+Citra: cju2xjz2ju8pe0993ysv9wg17
+------------------------------------------------------------
+Nilai fitur:
+  • Area              : 44457.0 px²
+  • Perimeter         : 1292.7 px
+  • Solidity          : 0.875
+  • Aspect Ratio      : 0.897
+  • Major Axis        : 329.3 px
+  • Feret Diameter    : 333.4 px
+
+Interpretasi:
+  • Ukuran objek berada di sekitar rata-rata dataset.
+  • Proporsi objek relatif SEIMBANG (mendekati persegi).
+  • Kekompakan bentuk: objek CUKUP KOMPAK.
+  • Dimensi objek: dimensi maksimum DI BAWAH rata-rata (major axis 329.3 px, Feret 333.4 px).
+  • Bentuk batas objek digambarkan oleh perimeter 1292.7 px dengan solidity 0.875.
