@@ -1,0 +1,50 @@
+flowchart TD
+    start(["<div style='min-width: 560px; padding: 6px 0;'><b>Mulai</b></div>"])
+    
+    prep["<div style='min-width: 780px; padding: 6px 0;'><b>Persiapan Data</b><br/>Dataset Kvasir-SEG · Citra asli · Ground Truth · Seleksi 25 citra</div>"]
+    
+    preproc["<div style='min-width: 780px; padding: 6px 0;'><b>Preprocessing dan Persiapan Citra</b><br/>Konversi ruang warna · Deteksi black border · Valid area mask</div>"]
+    
+    seg_title["<div style='min-width: 780px; padding: 6px 0;'><b>Tiga Pendekatan Segmentasi</b></div>"]
+
+    subgraph methods [" "]
+        direction LR
+        m1["<div style='min-width: 210px; padding: 6px 0;'><b>Metode 1</b><br/>Otsu Thresholding<br/>Gaussian Blur + Morfologi</div>"]
+        m2["<div style='min-width: 210px; padding: 6px 0;'><b>Metode 2</b><br/>K-Means<br/>Lab · K=3 dan K=4</div>"]
+        m3["<div style='min-width: 210px; padding: 6px 0;'><b>Metode 3</b><br/>Channel Cr<br/>Otsu + opsi morfologi</div>"]
+        m1 --- m2 --- m3
+    end
+    
+    eval["<div style='min-width: 780px; padding: 6px 0;'><b>Evaluasi Segmentasi</b><br/>Perbandingan Predicted Mask dengan Ground Truth<br/>IoU · Dice · Precision · Recall</div>"]
+    
+    select["<div style='min-width: 780px; padding: 6px 0;'><b>Pemilihan Metode Terbaik</b></div>"]
+    
+    clean["<div style='min-width: 780px; padding: 6px 0;'><b>Pembersihan Mask</b><br/>Connected Component Labeling · Largest Region</div>"]
+    
+    extract["<div style='min-width: 780px; padding: 6px 0;'><b>Ekstraksi Fitur Bentuk</b><br/>Area · Perimeter · Bounding Box · Solidity · Axis · Feret Diameter</div>"]
+    
+    finish(["<div style='min-width: 560px; padding: 6px 0;'><b>Hasil, Analisis, dan Kesimpulan</b></div>"])
+
+    start --> prep
+    prep --> preproc
+    preproc --> seg_title
+    seg_title --> methods
+    methods --> eval
+    eval --> select
+    select --> clean
+    clean --> extract
+    extract --> finish
+
+    classDef greenBox fill:#e6f4ea,stroke:#ceead6,stroke-width:1.5px,color:#111,rx:10,ry:10;
+    classDef blueBox fill:#e8f0fe,stroke:#d2e3fc,stroke-width:1.5px,color:#111,rx:10,ry:10;
+    classDef cyanBox fill:#e4f7fb,stroke:#cbf0f8,stroke-width:1.5px,color:#111,rx:10,ry:10;
+    classDef yellowBox fill:#fef7e0,stroke:#feefc3,stroke-width:1.5px,color:#111,rx:10,ry:10;
+    classDef headerBox fill:#ffffff,stroke:#5f6368,stroke-width:1.5px,color:#111,rx:10,ry:10;
+
+    class start,finish greenBox;
+    class prep,preproc,eval,clean,extract blueBox;
+    class m1,m2,m3 cyanBox;
+    class select yellowBox;
+    class seg_title headerBox;
+
+    style methods fill:transparent,stroke:transparent;
