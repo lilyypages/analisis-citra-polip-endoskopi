@@ -286,6 +286,7 @@ analisis-citra-polip-endoskopi/
     ├── Percobaan_1_Final/
     ├── Percobaan_2/
     └── Percobaan_3/
+```
 
 ## 8. Expected Outputs
 
