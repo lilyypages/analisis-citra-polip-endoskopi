@@ -262,34 +262,30 @@ Alur utama penyelesaian proyek:
 
 ## 7. Repository Structure
 
-Struktur repository dapat disesuaikan dengan file implementasi yang tersedia.
+Struktur repository berikut disusun berdasarkan file notebook, diagram alur, dan folder hasil/eksperimen yang tersedia saat ini:
 
 ```text
-Biomedical-Image-Processing/
+analisis-citra-polip-endoskopi/
 │
+├── .gitignore
 ├── README.md
+├── 00_flowchart.mermaid
 │
-├── notebooks/
-│   ├── 01_Data_Exploration.ipynb
-│   ├── 02_Image_Segmentation.ipynb
-│   ├── 03_Feature_Extraction.ipynb
-│   └── 04_Feature_Analysis.ipynb
+├── 01_Preprocesing_&_Segmentasi.ipynb
+├── 02_Persiapan_Ekstrasi_FItur.ipynb
+├── 03_Ekstrasi_FItur_Image.ipynb
+├── 03_Ekstrasi_Fitur_Tabular.ipynb
+├── 04_Hasil_Akhir_&_Kesimpulan.ipynb
 │
-├── dataset/
-│   ├── images/
-│   └── masks/
-│
-├── results/
-│   ├── segmentation/
-│   ├── evaluation/
-│   ├── feature_extraction/
-│   └── visualization/
-│
-└── docs/
-    └── project_report/
-```
-
-*Catatan: Nama folder dan notebook di atas merupakan struktur dokumentasi yang disarankan. Sesuaikan dengan struktur aktual repository.*
+└── Berhasil/
+    ├── Datasets/
+    ├── Ekstrasi_Fitur/
+    ├── Hasil_Ekstraksi/
+    ├── Hasil_Segmentasi/
+    ├── Percobaan_1/
+    ├── Percobaan_1_Final/
+    ├── Percobaan_2/
+    └── Percobaan_3/
 
 ## 8. Expected Outputs
 
