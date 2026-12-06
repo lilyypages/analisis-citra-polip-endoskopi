@@ -1,0 +1,19 @@
+{
+  "Tabel 25 citra (14 fitur)": "Hasil_Ekstraksi\\hasil_ekstraksi_fitur_25_citra.csv",
+  "Statistik deskriptif 25 citra": "Hasil_Ekstraksi\\statistik_deskriptif_25_citra.csv",
+  "Grafik 5 fitur utama": "Hasil_Ekstraksi\\grafik_5_fitur_utama.png",
+  "Analisis otomatis 25 citra (teks)": "Hasil_Ekstraksi\\analisis_per_citra.txt",
+  "Perbandingan Pred vs GT (detail)": "Hasil_Ekstraksi\\perbandingan_prediksi_vs_gt.csv",
+  "Ringkasan perbandingan Pred vs GT": "Hasil_Ekstraksi\\ringkasan_perbandingan_prediksi_vs_gt.csv",
+  "Contoh pembahasan Bab IV (teks)": "Hasil_Ekstraksi\\contoh_pembahasan_bab_iv.txt",
+  "Peringkat kemiripan Mask vs GT": "Hasil_Ekstraksi\\peringkat_kemiripan_mask_vs_gt.csv",
+  "Ringkasan IoU per kelompok": "Hasil_Ekstraksi\\ringkasan_iou_per_kelompok.csv",
+  "Hasil dikelompokkan per kategori": "Hasil_Ekstraksi\\hasil_dikelompokkan_per_kategori.csv",
+  "Analisis pola error per kelompok": "Hasil_Ekstraksi\\analisis_error_per_kelompok.csv",
+  "Grafik peringkat kemiripan": "Hasil_Ekstraksi\\grafik_peringkat_kemiripan.png",
+  "Grafik IoU per kelompok": "Hasil_Ekstraksi\\grafik_iou_per_kelompok.png",
+  "Overlay Top 5": "Hasil_Ekstraksi\\overlay_top_5.png",
+  "Overlay Bottom 5": "Hasil_Ekstraksi\\overlay_bottom_5.png",
+  "Folder Lampiran Analisis": "Hasil_Ekstraksi\\Lampiran_Analisis",
+  "Folder Kelompok Kategori": "Hasil_Ekstraksi\\Kelompok_Kategori"
+}

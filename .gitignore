@@ -1,3 +1,11 @@
-Percobaan_1/
-Percobaan_2/
-Percobaan_3/
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp

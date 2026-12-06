@@ -207,7 +207,8 @@ Fitur yang dianalisis meliputi:
 | Axis | Minor Axis Length | Panjang sumbu minor objek. |
 | Position | Centroid X | Koordinat horizontal pusat objek. |
 | Position | Centroid Y | Koordinat vertikal pusat objek. |
-| Shape | Aspect Ratio | Perbandingan dimensi atau sumbu objek. |
+| Shape | Aspect Ratio Axis | Perbandingan panjang sumbu utama terhadap sumbu minor (`Major / Minor`). |
+| Shape | Aspect Ratio Bounding Box | Perbandingan lebar terhadap tinggi kotak pembatas (`Width / Height`). |
 | Geometry | Maximum Feret Diameter | Jarak maksimum antara dua titik pada batas objek. |
 
 ### 4.8 Feature Analysis
@@ -262,33 +263,94 @@ Alur utama penyelesaian proyek:
 
 ## 7. Repository Structure
 
-Struktur repository berikut disusun berdasarkan file notebook, diagram alur, dan folder hasil/eksperimen yang tersedia saat ini:
+Struktur repository final (siap dikumpulkan dan digunakan sebagai bahan laporan):
 
 ```text
-analisis-citra-polip-endoskopi/
+Project-akhir/
 │
 ├── .gitignore
 ├── README.md
+├── LAPORAN_AKHIR.md               # Laporan akhir gabungan lengkap (NB 01–04)
+├── requirements.txt
 ├── 00_flowchart.mermaid
 │
-├── 01_Preprocesing_&_Segmentasi.ipynb
-├── 02_Persiapan_Ekstrasi_FItur.ipynb
-├── 03_Ekstrasi_FItur_Image.ipynb
-├── 03_Ekstrasi_Fitur_Tabular.ipynb
+├── 01_Preprocessing_&_Segmentasi.ipynb
+├── 02_Persiapan_Ekstraksi_Fitur.ipynb
+├── 03_Ekstraksi_Fitur_Image.ipynb
+├── 03_Ekstraksi_Fitur_Tabular.ipynb
 ├── 04_Hasil_Akhir_&_Kesimpulan.ipynb
 │
-└── Berhasil/
-    ├── Datasets/
-    ├── Ekstrasi_Fitur/
-    ├── Hasil_Ekstraksi/
-    ├── Hasil_Segmentasi/
-    ├── Percobaan_1/
-    ├── Percobaan_1_Final/
-    ├── Percobaan_2/
-    └── Percobaan_3/
+├── Datasets/                      # 25 citra endoskopi & Ground Truth mask terpilih
+│   ├── Images/
+│   └── Masks/
+│
+├── Hasil_Percobaan/               # Visualisasi perbandingan 3 metode segmentasi (NB 01)
+│   ├── Percobaan_1/               # Otsu Grayscale
+│   ├── Percobaan_1_Final/         # Otsu Grayscale + Morfologi (terpilih)
+│   ├── Percobaan_2/               # K-Means Lab (K=3 & K=4)
+│   └── Percobaan_3/               # Otsu Channel Cr (YCrCb)
+│
+├── Hasil_Segmentasi/              # Artefak segmentasi final (NB 02)
+│   ├── Mask_Biner/                # 25 binary mask (*_mask.png)
+│   └── Objek_RGB/                 # 25 objek polip RGB (*_seg.png)
+│
+├── Visualisasi_Fitur/             # Visualisasi noise removal & fitur bentuk 2x3 (NB 03 Image)
+│   ├── Tahapan_Noise_Removal/     # 25 gambar tahapan pembersihan mask
+│   ├── *_gabungan.png             # 25 gambar gabungan 6 panel
+│   └── ringkasan_fitur_bentuk.csv
+│
+└── Hasil_Ekstraksi/               # Tabel fitur, statistik, grafik, & pengelompokan IoU (NB 03 Tabular & NB 04)
+    ├── features.csv
+    ├── hasil_ekstraksi_fitur_25_citra.csv
+    ├── statistik_deskriptif_25_citra.csv
+    ├── perbandingan_prediksi_vs_gt.csv
+    ├── ringkasan_perbandingan_prediksi_vs_gt.csv
+    ├── peringkat_kemiripan_mask_vs_gt.csv
+    ├── ringkasan_iou_per_kelompok.csv
+    ├── hasil_dikelompokkan_per_kategori.csv
+    ├── analisis_error_per_kelompok.csv
+    ├── analisis_per_citra.txt
+    ├── contoh_pembahasan_bab_iv.txt
+    ├── daftar_output.json
+    ├── grafik_5_fitur_utama.png
+    ├── grafik_peringkat_kemiripan.png
+    ├── grafik_iou_per_kelompok.png
+    ├── overlay_top_5.png
+    ├── overlay_bottom_5.png
+    ├── Lampiran_Analisis/         # 25 teks narasi + 5 gambar contoh pembahasan Bab IV
+    └── Kelompok_Kategori/         # CSV, overlay, & laporan teks terkelompok per kategori IoU
 ```
 
-## 8. Expected Outputs
+## 8. Key Results Summary
+
+### 8.1 Metode Segmentasi Terpilih
+- **Otsu Thresholding Grayscale + Operasi Morfologi (Percobaan 1)** menjadi metode terbaik dengan rata-rata *Pixel Accuracy* **84.16%** (96% citra mencapai akurasi > 0.70), mengungguli K-Means (Lab) dan Channel Cr (YCrCb).
+
+### 8.2 Evaluasi Kemiripan (IoU) & Pengelompokan 5 Kategori (25 Citra)
+Rata-rata IoU keseluruhan = **0.6070** (Median = **0.6348**, rentang `0.2420 – 0.8955`):
+
+| Kategori | Batas IoU | Titik Tengah Batas | Jumlah Citra (%) | Mean IoU | Median IoU (Nilai Tengah) | Rentang Aktual |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 🔵 Sangat Baik | `IoU ≥ 0.85` | 0.925 | 1 (4.0%) | 0.8955 | 0.8955 | 0.8955 |
+| 🟢 Baik | `0.75 ≤ IoU < 0.85` | 0.800 | 4 (16.0%) | 0.8184 | 0.8224 | 0.7949 – 0.8340 |
+| 🟡 Cukup | `0.60 ≤ IoU < 0.75` | 0.675 | 9 (36.0%) | 0.6644 | 0.6639 | 0.6207 – 0.7216 |
+| 🟠 Kurang | `0.40 ≤ IoU < 0.60` | 0.500 | 9 (36.0%) | 0.4986 | 0.4990 | 0.4118 – 0.5885 |
+| 🔴 Buruk | `IoU < 0.40` | 0.200 | 2 (8.0%) | 0.2695 | 0.2695 | 0.2420 – 0.2970 |
+
+## 9. How to Run
+
+1. Instal dependensi:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Jalankan notebook secara berurutan dari root direktori proyek:
+   1. `01_Preprocessing_&_Segmentasi.ipynb` — perbandingan 3 metode segmentasi & evaluasi.
+   2. `02_Persiapan_Ekstraksi_Fitur.ipynb` — menyimpan mask biner & objek RGB metode terpilih ke `Hasil_Segmentasi/`.
+   3. `03_Ekstraksi_Fitur_Image.ipynb` — visualisasi noise removal & fitur bentuk 2×3 ke `Visualisasi_Fitur/`.
+   4. `03_Ekstraksi_Fitur_Tabular.ipynb` — ekstraksi 14 fitur geometris ke `Hasil_Ekstraksi/features.csv`.
+   5. `04_Hasil_Akhir_&_Kesimpulan.ipynb` — tabel final, statistik, grafik, pengelompokan 5 kategori IoU, analisis pola error, dan kesimpulan akhir.
+
+## 10. Expected Outputs
 
 Hasil yang diharapkan dari proyek ini meliputi:
 
@@ -305,7 +367,7 @@ Hasil yang diharapkan dari proyek ini meliputi:
 11. Statistik dan grafik analisis fitur.
 12. Kesimpulan hasil pengolahan citra.
 
-## 9. Limitations
+## 11. Limitations
 
 Beberapa batasan dalam proyek ini:
 
@@ -316,7 +378,7 @@ Beberapa batasan dalam proyek ini:
 - Pengukuran fitur dilakukan dalam satuan piksel, bukan ukuran fisik seperti milimeter.
 - Hasil ekstraksi fitur menggambarkan karakteristik geometris mask dan bukan merupakan diagnosis medis.
 
-## 10. References
+## 12. References
 
 1. Jha, D., et al. (2020). Kvasir-SEG: A segmented polyp dataset. *MultiMedia Modeling*, 451–462. https://doi.org/10.1007/978-3-030-37734-2_37
 

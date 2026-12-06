@@ -17,13 +17,15 @@ flowchart TD
     
     eval["<div style='min-width: 780px; padding: 6px 0;'><b>Evaluasi Segmentasi</b><br/>Perbandingan Predicted Mask dengan Ground Truth<br/>IoU · Dice · Precision · Recall</div>"]
     
-    select["<div style='min-width: 780px; padding: 6px 0;'><b>Pemilihan Metode Terbaik</b></div>"]
+    select["<div style='min-width: 780px; padding: 6px 0;'><b>Pemilihan Metode Terbaik</b><br/>Otsu Thresholding Grayscale + Operasi Morfologi</div>"]
     
     clean["<div style='min-width: 780px; padding: 6px 0;'><b>Pembersihan Mask</b><br/>Connected Component Labeling · Largest Region</div>"]
     
-    extract["<div style='min-width: 780px; padding: 6px 0;'><b>Ekstraksi Fitur Bentuk</b><br/>Area · Perimeter · Bounding Box · Solidity · Axis · Feret Diameter</div>"]
+    extract["<div style='min-width: 780px; padding: 6px 0;'><b>Ekstraksi 14 Fitur Geometris</b><br/>Area · Perimeter · Bounding Box · Solidity · Axis · Aspect Ratio · Feret Diameter</div>"]
+
+    group["<div style='min-width: 780px; padding: 6px 0;'><b>Kategorisasi & Pengelompokan IoU (5 Kelompok)</b><br/>Sangat Baik · Baik · Cukup · Kurang · Buruk<br/>Nilai Tengah (Mean/Median) per Kelompok & Analisis Over/Under-Segmentation</div>"]
     
-    finish(["<div style='min-width: 560px; padding: 6px 0;'><b>Hasil, Analisis, dan Kesimpulan</b></div>"])
+    finish(["<div style='min-width: 560px; padding: 6px 0;'><b>Hasil Akhir, Visualisasi, dan Kesimpulan</b></div>"])
 
     start --> prep
     prep --> preproc
@@ -33,7 +35,8 @@ flowchart TD
     eval --> select
     select --> clean
     clean --> extract
-    extract --> finish
+    extract --> group
+    group --> finish
 
     classDef greenBox fill:#e6f4ea,stroke:#ceead6,stroke-width:1.5px,color:#111,rx:10,ry:10;
     classDef blueBox fill:#e8f0fe,stroke:#d2e3fc,stroke-width:1.5px,color:#111,rx:10,ry:10;
@@ -42,7 +45,7 @@ flowchart TD
     classDef headerBox fill:#ffffff,stroke:#5f6368,stroke-width:1.5px,color:#111,rx:10,ry:10;
 
     class start,finish greenBox;
-    class prep,preproc,eval,clean,extract blueBox;
+    class prep,preproc,eval,clean,extract,group blueBox;
     class m1,m2,m3 cyanBox;
     class select yellowBox;
     class seg_title headerBox;

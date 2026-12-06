@@ -1,0 +1,55 @@
+LAPORAN PENGELOMPOKAN HASIL SEGMENTASI & EKSTRAKSI FITUR PER KATEGORI IoU
+================================================================================
+Total Citra : 25
+Mean IoU Keseluruhan   : 0.6070
+Median IoU Keseluruhan : 0.6348
+
+--------------------------------------------------------------------------------
+KELOMPOK 🔵 Sangat Baik | Batas: IoU ≥ 0.85 (Titik Tengah Batas: 0.925)
+Jumlah: 1 citra (4.0%) | Mean IoU: 0.8955 | Median IoU (Nilai Tengah): 0.8955 | Rentang: 0.8955–0.8955
+--------------------------------------------------------------------------------
+   1. [#01] cju1fr4etsmrr09933u4t4aql      IoU=0.8955 | Dice=0.9449 | Prec=0.9979 | Rec=0.8972 | Area=74680 | Sol=0.971
+
+--------------------------------------------------------------------------------
+KELOMPOK 🟢 Baik | Batas: 0.75 ≤ IoU < 0.85 (Titik Tengah Batas: 0.800)
+Jumlah: 4 citra (16.0%) | Mean IoU: 0.8184 | Median IoU (Nilai Tengah): 0.8224 | Rentang: 0.7949–0.8340
+--------------------------------------------------------------------------------
+   1. [#02] cju1cj3f0qi5n0993ut8f49rj      IoU=0.8340 | Dice=0.9095 | Prec=0.9318 | Rec=0.8882 | Area=73040 | Sol=0.850
+   2. [#03] cju2r6mt2om21099352pny5gw      IoU=0.8325 | Dice=0.9086 | Prec=0.9603 | Rec=0.8622 | Area=87890 | Sol=0.776
+   3. [#04] cju2rkjfwoxys0993x768l1j2      IoU=0.8123 | Dice=0.8964 | Prec=0.8829 | Rec=0.9103 | Area=68472 | Sol=0.904
+   4. [#05] cju2uwz9f5yf1085506cfamfx      IoU=0.7949 | Dice=0.8857 | Prec=0.9607 | Rec=0.8216 | Area=276956 | Sol=0.917
+
+--------------------------------------------------------------------------------
+KELOMPOK 🟡 Cukup | Batas: 0.60 ≤ IoU < 0.75 (Titik Tengah Batas: 0.675)
+Jumlah: 9 citra (36.0%) | Mean IoU: 0.6644 | Median IoU (Nilai Tengah): 0.6639 | Rentang: 0.6207–0.7216
+--------------------------------------------------------------------------------
+   1. [#06] cju2uokeg5jm20799xwgsyz89      IoU=0.7216 | Dice=0.8383 | Prec=1.0000 | Rec=0.7216 | Area=67965 | Sol=0.802
+   2. [#07] cju2u4pymvc720988wsxrmi84      IoU=0.6874 | Dice=0.8148 | Prec=0.8793 | Rec=0.7591 | Area=77147 | Sol=0.948
+   3. [#08] cju2wzu8wxtgu09880ku9x1pg      IoU=0.6755 | Dice=0.8063 | Prec=1.0000 | Rec=0.6755 | Area=35377 | Sol=0.926
+   4. [#09] cju2xjz2ju8pe0993ysv9wg17      IoU=0.6713 | Dice=0.8033 | Prec=0.8418 | Rec=0.7682 | Area=44457 | Sol=0.875
+   5. [#10] cju2sggy13na70855tbeoqgha      IoU=0.6639 | Dice=0.7980 | Prec=0.9916 | Rec=0.6676 | Area=50457 | Sol=0.895
+   6. [#11] cju1c0qb4tzi308355wtsnp0y      IoU=0.6528 | Dice=0.7899 | Prec=0.6749 | Rec=0.9522 | Area=162335 | Sol=0.720
+   7. [#12] cju1f15k3w4ct0835cmde6ypo      IoU=0.6520 | Dice=0.7894 | Prec=0.6958 | Rec=0.9120 | Area=53672 | Sol=0.804
+   8. [#13] cju2nbdpmlmcj0993s1cht0dz      IoU=0.6348 | Dice=0.7766 | Prec=0.6462 | Rec=0.9730 | Area=118360 | Sol=0.823
+   9. [#14] cju2xf8e5y2wm08359vcgk09b      IoU=0.6207 | Dice=0.7660 | Prec=0.9970 | Rec=0.6219 | Area=66396 | Sol=0.802
+
+--------------------------------------------------------------------------------
+KELOMPOK 🟠 Kurang | Batas: 0.40 ≤ IoU < 0.60 (Titik Tengah Batas: 0.500)
+Jumlah: 9 citra (36.0%) | Mean IoU: 0.4986 | Median IoU (Nilai Tengah): 0.4990 | Rentang: 0.4118–0.5885
+--------------------------------------------------------------------------------
+   1. [#15] cju2okvco06xc0799kxe5n1qh      IoU=0.5885 | Dice=0.7410 | Prec=0.7529 | Rec=0.7294 | Area=98264 | Sol=0.864
+   2. [#16] cju2t9tdwuk700835kv0ljmtl      IoU=0.5700 | Dice=0.7261 | Prec=0.7090 | Rec=0.7440 | Area=48929 | Sol=0.921
+   3. [#17] cju1c6yfz42md08550zgoz3pw      IoU=0.5333 | Dice=0.6956 | Prec=0.6543 | Rec=0.7424 | Area=86278 | Sol=0.875
+   4. [#18] cju2top2ruxxy0988p1svx36g      IoU=0.5056 | Dice=0.6716 | Prec=0.5197 | Rec=0.9489 | Area=111920 | Sol=0.884
+   5. [#19] cju2p0eveqtdc0835gpi3p93i      IoU=0.4990 | Dice=0.6658 | Prec=0.5138 | Rec=0.9454 | Area=66731 | Sol=0.823
+   6. [#20] cju2wtwj87kys0855kx6mddzw      IoU=0.4788 | Dice=0.6476 | Prec=0.9978 | Rec=0.4793 | Area=67677 | Sol=0.772
+   7. [#21] cju2qqn5ys4uo0988ewrt2ip2      IoU=0.4611 | Dice=0.6311 | Prec=0.9999 | Rec=0.4611 | Area=80961 | Sol=0.798
+   8. [#22] cju2r2obh2bjm08553kng0rh7      IoU=0.4391 | Dice=0.6103 | Prec=0.4418 | Rec=0.9865 | Area=98229 | Sol=0.901
+   9. [#23] cju2lberzkdzm09938cl40pog      IoU=0.4118 | Dice=0.5834 | Prec=0.4575 | Rec=0.8049 | Area=118177 | Sol=0.929
+
+--------------------------------------------------------------------------------
+KELOMPOK 🔴 Buruk | Batas: IoU < 0.40 (Titik Tengah Batas: 0.200)
+Jumlah: 2 citra (8.0%) | Mean IoU: 0.2695 | Median IoU (Nilai Tengah): 0.2695 | Rentang: 0.2420–0.2970
+--------------------------------------------------------------------------------
+   1. [#24] cju2ntxtdzlvu0799xl3j9pan      IoU=0.2970 | Dice=0.4580 | Prec=0.3170 | Rec=0.8253 | Area=23994 | Sol=0.871
+   2. [#25] cju0sxqiclckk08551ycbwhno      IoU=0.2420 | Dice=0.3896 | Prec=0.2444 | Rec=0.9610 | Area=51786 | Sol=0.788

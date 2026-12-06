@@ -1,0 +1,2 @@
+No_Kelompok,Peringkat,IoU,Dice,Precision,Recall,Area_Pred,Area_GT,Intersect,Union,stem,Kategori,Area,Perimeter,Solidity,Aspect_Ratio_BBox,Max_Feret_Diameter,Batas_IoU,Titik_Tengah_Batas,Mean_IoU_Kelompok,Median_IoU_Kelompok
+1,1,0.8955,0.9449,0.9979,0.8972,74680,83059,74522,83217,cju1fr4etsmrr09933u4t4aql,🔵 Sangat Baik,74680.0,1114.874241767195,0.970576003327095,0.8964497041420119,380.9632568359375,IoU ≥ 0.85,0.925,0.8955,0.8955
